@@ -1,0 +1,39 @@
+============================================================
+RANDOM FOREST CLASSIFIER - RESULTS
+============================================================
+
+1. DATASET INFORMATION
+----------------------------------------
+File location: C:\Users\LENOVO\Downloads\heart.csv
+Shape: (1025, 14)
+Classes: {1: 526, 0: 499}
+
+2. MODEL CONFIGURATION
+----------------------------------------
+Algorithm: Random Forest
+Number of trees: 100
+Test size: 20%
+Random state: 42
+
+3. PERFORMANCE METRICS
+----------------------------------------
+Accuracy:  0.9854
+Precision: 1.0000
+Recall:    0.9714
+F1-Score:  0.9855
+
+4. CONFUSION MATRIX
+----------------------------------------
+TN (True Negative):  100
+FP (False Positive): 0
+FN (False Negative): 3
+TP (True Positive):  102
+
+5. TOP 5 FEATURE IMPORTANCE
+----------------------------------------
+feature  importance
+     cp    0.152984
+     ca    0.119675
+thalach    0.112220
+   thal    0.107580
+oldpeak    0.103398

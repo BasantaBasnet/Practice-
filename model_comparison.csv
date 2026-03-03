@@ -1,0 +1,4 @@
+Model,Validation Accuracy
+Decision Tree,0.6883214059592103
+Random Forest (Default),0.7217628211277604
+Random Forest (Tuned),0.7106924272366225
